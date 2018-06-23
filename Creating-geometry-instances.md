@@ -4,7 +4,7 @@ Some of the geometry types (currently only one :wink: -> Plane) also have class 
 
 ## Sphere
 
-You can create a sphere instance using the ```__init__()``` method of the Sphere class.
+You can create a sphere instance by using the ```__init__()``` method of the Sphere class.
 
 ```python
 def __init__(self, center_x, center_y, center_z, radius):
@@ -19,4 +19,22 @@ def __init__(self, center_x, center_y, center_z, radius):
 
 ## 2D Circle
 
+You can create a circle instance by using the ```__init__()``` method of the Circle2D class.
+
+```python
+def __init__(self, center_x, center_y, radius):
+```
+
+| parameter  | description |
+| ------------- | ------------- |
+| center_x (float)  | The x coordinate of the circle center point |
+| center_y (float)  | The y coordinate of the circle center point |
+| radius (float)  | The radius of the circle |
+
 ## Plane
+
+You can create a plane instance by using the ```__init__()``` method of the Plane class.
+
+```python
+def __init__(self, normal_vec, d_origin, ref_point, radius):
+```
