@@ -1,1 +1,0 @@
-Welcome to the documentation of the random-geometry-points python package.
