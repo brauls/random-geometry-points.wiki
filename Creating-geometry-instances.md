@@ -41,7 +41,7 @@ def __init__(self, normal_vec, d_origin, ref_point, radius):
 
 | parameter  | description |
 | ------------- | ------------- |
-| normal_vec (tuple (float, float, float))  | The normal vector of the plane. The vector does not have to be normalized (it will be normalized for you, if you pass in an unnormalized vector). |
-| d_origin (float) | The smallest distance of the plane from the origin. |
-| ref_point (tuple (float, float, float)) | An arbitrary point on the plane. |
+| normal_vec (tuple (float, float, float))  | The unit normal vector of the plane. If you pass an unnormalized vector, then that vector will be normalized for you. The vector's magnitude must be greater or equal 0.9, otherwise an exception will be thrown (see [error handling](https://github.com/brauls/random-geometry-points/wiki/Error-handling)). |
+| d_origin (float) | The smallest distance of the plane from the origin. You can also pass a negative value (e.g. as an alternative to changing the normal vector's orientation to point from the origin to the plane). |
+| ref_point (tuple (float, float, float)) | An arbitrary point on the plane, which is used to define the "area" in which the randomly generated points should lie. |
 | radius (float) | The radius around the ref_point in which all randomly generated plane points should lie. |
