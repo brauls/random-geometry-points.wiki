@@ -12,10 +12,10 @@ def __init__(self, center_x, center_y, center_z, radius):
 
 | parameter  | description |
 | ------------- | ------------- |
-| center_x (float)  | The x coordinate of the sphere center point |
-| center_y (float)  | The y coordinate of the sphere center point |
-| center_z (float)  | The z coordinate of the sphere center point |
-| radius (float)  | The radius of the sphere |
+| center_x (float) | The x coordinate of the sphere center point. |
+| center_y (float) | The y coordinate of the sphere center point. |
+| center_z (float) | The z coordinate of the sphere center point. |
+| radius (float) | The radius of the sphere. |
 
 ## 2D Circle
 
@@ -27,14 +27,21 @@ def __init__(self, center_x, center_y, radius):
 
 | parameter  | description |
 | ------------- | ------------- |
-| center_x (float)  | The x coordinate of the circle center point |
-| center_y (float)  | The y coordinate of the circle center point |
-| radius (float)  | The radius of the circle |
+| center_x (float) | The x coordinate of the circle center point. |
+| center_y (float) | The y coordinate of the circle center point. |
+| radius (float) | The radius of the circle. |
 
 ## Plane
 
-You can create a plane instance by using the ```__init__()``` method of the Plane class.
+You can create a plane instance by using the ```__init__()``` method of the Plane class. You may use the ```__init__()``` method if you know the parameters of the plane's hessian normal form as well as the coordinates of a point lying on the plane.
 
 ```python
 def __init__(self, normal_vec, d_origin, ref_point, radius):
 ```
+
+| parameter  | description |
+| ------------- | ------------- |
+| normal_vec (tuple (float, float, float))  | The normal vector of the plane. The vector does not have to be normalized (it will be normalized for you, if you pass in an unnormalized vector). |
+| d_origin (float) | The smallest distance of the plane from the origin. |
+| ref_point (tuple (float, float, float)) | An arbitrary point on the plane. |
+| radius (float) | The radius around the ref_point in which all randomly generated plane points should lie. |
