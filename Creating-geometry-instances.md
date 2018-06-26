@@ -14,10 +14,10 @@ def __init__(self, center_x, center_y, center_z, radius):
 
 | parameter  | description | constraints |
 | ------------- | ------------- | ------------- |
-| center_x (float) | The x coordinate of the sphere center point. | |
-| center_y (float) | The y coordinate of the sphere center point. | |
-| center_z (float) | The z coordinate of the sphere center point. | |
-| radius (float) | The radius of the sphere. | > 0 |
+| center_x (`float`) | The x coordinate of the sphere center point. | |
+| center_y (`float`) | The y coordinate of the sphere center point. | |
+| center_z (`float`) | The z coordinate of the sphere center point. | |
+| radius (`float`) | The radius of the sphere. | > 0 |
 
 ## 2D Circle
 
@@ -31,9 +31,9 @@ def __init__(self, center_x, center_y, radius):
 
 | parameter  | description | constraints |
 | ------------- | ------------- | ------------- |
-| center_x (float) | The x coordinate of the circle center point. | |
-| center_y (float) | The y coordinate of the circle center point. | |
-| radius (float) | The radius of the circle. | > 0 |
+| center_x (`float`) | The x coordinate of the circle center point. | |
+| center_y (`float`) | The y coordinate of the circle center point. | |
+| radius (`float`) | The radius of the circle. | > 0 |
 
 ## Plane
 
@@ -47,10 +47,10 @@ def __init__(self, normal_vec, d_origin, ref_point, radius):
 
 | parameter  | description | constraints |
 | ------------- | ------------- | ------------- |
-| normal_vec (tuple (float, float, float))  | The unit normal vector of the plane. If you pass an unnormalized vector, then that vector will be normalized for you. The vector's magnitude must be greater or equal 0.9, otherwise an exception will be thrown (see [error handling](https://github.com/brauls/random-geometry-points/wiki/Error-handling)). | magnitude >= 0.9 |
-| d_origin (float) | The smallest distance of the plane from the origin. You can also pass a negative value (e.g. as an alternative to changing the normal vector's orientation to point from the origin to the plane). | |
-| ref_point (tuple (float, float, float)) | An arbitrary point on the plane, which is used to define the "area" in which the randomly generated points should lie. | must lie on the plane |
-| radius (float) | The radius around the ref_point in which all randomly generated plane points should lie. | > 0 |
+| normal_vec (`tuple (float, float, float)`)  | The unit normal vector of the plane. If you pass an unnormalized vector, then that vector will be normalized for you. The vector's magnitude must be greater or equal 0.9, otherwise an exception will be thrown (see [error handling](https://github.com/brauls/random-geometry-points/wiki/Error-handling)). | magnitude >= 0.9 |
+| d_origin (`float`) | The smallest distance of the plane from the origin. You can also pass a negative value (e.g. as an alternative to changing the normal vector's orientation to point from the origin to the plane). | |
+| ref_point (`tuple (float, float, float)`) | An arbitrary point on the plane, which is used to define the "area" in which the randomly generated points should lie. | must lie on the plane |
+| radius (`float`) | The radius around the ref_point in which all randomly generated plane points should lie. | > 0 |
 
 ### ```from_normal_form(cls, normal_vec, position_vec, radius)```
 
@@ -62,9 +62,9 @@ def from_normal_form(cls, normal_vec, position_vec, radius):
 
 | parameter  | description | constraints |
 | ------------- | ------------- | ------------- |
-| normal_vec (tuple (float, float, float))  | The unit normal vector of the plane. If you pass an unnormalized vector, then that vector will be normalized for you. The vector's magnitude must be greater or equal 0.9, otherwise an exception will be thrown (see [error handling](https://github.com/brauls/random-geometry-points/wiki/Error-handling)). | magnitude >= 0.9 |
-| position_vec (tuple (float, float, float)) | An arbitrary point on the plane, which is also used to define the "area" in which the randomly generated points should lie. | |
-| radius (float) | The radius around the position_vec in which all randomly generated plane points should lie. | > 0 |
+| normal_vec (`tuple (float, float, float)`)  | The unit normal vector of the plane. If you pass an unnormalized vector, then that vector will be normalized for you. The vector's magnitude must be greater or equal 0.9, otherwise an exception will be thrown (see [error handling](https://github.com/brauls/random-geometry-points/wiki/Error-handling)). | magnitude >= 0.9 |
+| position_vec (`tuple (float, float, float)`) | An arbitrary point on the plane, which is also used to define the "area" in which the randomly generated points should lie. | |
+| radius (`float`) | The radius around the position_vec in which all randomly generated plane points should lie. | > 0 |
 
 ### ```from_hessian_normal_form(cls, normal_vec, d_origin, radius)```
 
@@ -76,6 +76,6 @@ def from_hessian_normal_form(cls, normal_vec, d_origin, radius):
 
 | parameter  | description | constraints |
 | ------------- | ------------- | ------------- |
-| normal_vec (tuple (float, float, float))  | The normal vector of the plane. The vector's magnitude must be greater or equal 0.9, otherwise an exception will be thrown (see [error handling](https://github.com/brauls/random-geometry-points/wiki/Error-handling)). | magnitude >= 0.9 |
-| d_origin (float) | The smallest distance of the plane from the origin. You can also pass a negative value (e.g. as an alternative to changing the normal vector's orientation to point from the origin to the plane). | |
-| radius (float) | The radius around the ref_point in which all randomly generated plane points should lie. The ref_point is calculated as the orthogonal projection of the origin on the plane. | > 0 |
+| normal_vec (`tuple (float, float, float)`)  | The normal vector of the plane. The vector's magnitude must be greater or equal 0.9, otherwise an exception will be thrown (see [error handling](https://github.com/brauls/random-geometry-points/wiki/Error-handling)). | magnitude >= 0.9 |
+| d_origin (`float`) | The smallest distance of the plane from the origin. You can also pass a negative value (e.g. as an alternative to changing the normal vector's orientation to point from the origin to the plane). | |
+| radius (`float`) | The radius around the ref_point in which all randomly generated plane points should lie. The ref_point is calculated as the orthogonal projection of the origin on the plane. | > 0 |
