@@ -4,7 +4,7 @@ Some of the geometry types (currently only one :wink: -> Plane) also have class 
 
 ## Sphere
 
-### `__init__(self, center_x, center_y, center_z, radius)`
+#### `__init__(self, center_x, center_y, center_z, radius)`
 
 You can create a sphere instance by using the ```__init__()``` method of the Sphere class.
 
@@ -21,7 +21,7 @@ def __init__(self, center_x, center_y, center_z, radius):
 
 ## 2D Circle
 
-### `__init__(self, center_x, center_y, radius)`
+#### `__init__(self, center_x, center_y, radius)`
 
 You can create a circle instance by using the `__init__` method of the Circle2D class.
 
@@ -37,7 +37,7 @@ def __init__(self, center_x, center_y, radius):
 
 ## Plane
 
-### `__init__(self, normal_vec, d_origin, ref_point, radius)`
+#### `__init__(self, normal_vec, d_origin, ref_point, radius)`
 
 You can create a plane instance by using the `__init__` method of the Plane class. You may use the `__init__` method if you know the parameters of the plane's hessian normal form as well as the coordinates of a point lying on the plane.
 
@@ -52,7 +52,7 @@ def __init__(self, normal_vec, d_origin, ref_point, radius):
 | ref_point (`tuple (float, float, float)`) | An arbitrary point on the plane, which is used to define the "area" in which the randomly generated points should lie. | must lie on the plane |
 | radius (`float`) | The radius around the ref_point in which all randomly generated plane points should lie. | > 0 |
 
-### `from_normal_form(cls, normal_vec, position_vec, radius)`
+#### `from_normal_form(cls, normal_vec, position_vec, radius)`
 
 You can create a plane instance by using the class method `from_normal_form` of the Plane class. You may use the `from_normal_form` method if you know the parameters of the plane's normal form.
 
@@ -66,7 +66,7 @@ def from_normal_form(cls, normal_vec, position_vec, radius):
 | position_vec (`tuple (float, float, float)`) | An arbitrary point on the plane, which is also used to define the "area" in which the randomly generated points should lie. | |
 | radius (`float`) | The radius around the position_vec in which all randomly generated plane points should lie. | > 0 |
 
-### `from_hessian_normal_form(cls, normal_vec, d_origin, radius)`
+#### `from_hessian_normal_form(cls, normal_vec, d_origin, radius)`
 
 You can create a plane instance by using the class method `from_hessian_normal_form` of the Plane class. You may use the `from_hessian_normal_form` method if you know the parameters of the plane's hessian normal form.
 
