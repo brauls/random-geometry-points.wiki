@@ -79,3 +79,5 @@ def from_hessian_normal_form(cls, normal_vec, d_origin, radius):
 | normal_vec (`tuple (float, float, float)`)  | The normal vector of the plane. The vector's magnitude must be greater or equal 0.9, otherwise an exception will be thrown (see [error handling](https://github.com/brauls/random-geometry-points/wiki/Error-handling)). | magnitude >= 0.9 |
 | d_origin (`float`) | The smallest distance of the plane from the origin. You can also pass a negative value (e.g. as an alternative to changing the normal vector's orientation to point from the origin to the plane). | |
 | radius (`float`) | The radius around the ref_point in which all randomly generated plane points should lie. The ref_point is calculated as the orthogonal projection of the origin on the plane. | > 0 |
+
+Proceed with [creating random points](https://github.com/brauls/random-geometry-points/wiki/Creating-random-points)
