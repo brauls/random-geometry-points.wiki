@@ -27,3 +27,6 @@ def create_random_point_generator(self, num_points):
 | num_points (`int`) | The number of random points to be created. | > 0 && < 100000 |
 
 **Yields** `tuple (float, float, float)` or `tuple (float, float)` depending on the geometry type
+
+<br></br>
+Proceed with [error handling](https://github.com/brauls/random-geometry-points/wiki/Error-handling)
