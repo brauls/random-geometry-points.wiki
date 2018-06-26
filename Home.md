@@ -4,6 +4,6 @@ For installation instructions and a basic usage example please see the [README](
 
 ### Contents
 
-* [Creating geometry instances](https://github.com/brauls/random-geometry-points/wiki/Creating-geometry-instances)
-* [Creating random points](https://github.com/brauls/random-geometry-points/wiki/Creating-random-points)
-* [Error handling](https://github.com/brauls/random-geometry-points/wiki/Error-handling)
+1. [Creating geometry instances](https://github.com/brauls/random-geometry-points/wiki/Creating-geometry-instances)
+2. [Creating random points](https://github.com/brauls/random-geometry-points/wiki/Creating-random-points)
+3. [Error handling](https://github.com/brauls/random-geometry-points/wiki/Error-handling)
